@@ -1,5 +1,9 @@
 # ◈ FRAMER — Smart Frame Extractor
 
+> **📦 Download moved to opsabove.com**
+> FRAMER is no longer distributed through GitHub Releases.
+> Download the latest version at **[opsabove.com/tools](https://opsabove.com/tools.html)**.
+
 > Extract frames from any drone or camera video — with or without GPS — for photogrammetry, 3D reconstruction, and any frame-based workflow.
 
 
@@ -33,7 +37,7 @@ GPS is **optional** — FRAMER works with or without an SRT telemetry file.
 
 ## Installation
 
-Download `FRAMER_setup_v1.0.0.exe` from [Releases](../../releases) and run the installer.
+Download the latest installer from **[opsabove.com/tools](https://opsabove.com/tools.html)**.
 No Python required — fully self-contained.
 
 **Requirements:** Windows 10 / 11 (x64)
