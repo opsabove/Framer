@@ -1,74 +1,70 @@
-# ◈ FRAMER — Smart Frame Extractor
+<div align="center">
 
-> **📦 Download moved to opsabove.com**
-> FRAMER is no longer distributed through GitHub Releases.
-> Download the latest version at **[opsabove.com/tools](https://opsabove.com/tools.html)**.
+# ◈ FRAMER PRO
 
-> Extract frames from any drone or camera video — with or without GPS — for photogrammetry, 3D reconstruction, and any frame-based workflow.
+### Video to Still-Grade Photogrammetry & 3DGS Frames
 
+> [!IMPORTANT]
+> **FRAMER has officially moved to [opsabove.com/tools](https://opsabove.com/tools.html)**
+>
+> All downloads, updates, tutorials, and licensing are now hosted exclusively on **[opsabove.com/tools](https://opsabove.com/tools.html)**.
+>
+> **👉 [Download FRAMER PRO (7-Day Free Trial)](https://opsabove.com/tools.html)** · **[Watch Video Tutorial](https://opsabove.com/tutorials.html?item=1796591724702)** · **[Explore Live 3DGS Examples](https://opsabove.com/spatial.html)**
 
-<img width="1913" height="1128" alt="Screenshot 2026-09-27 210452" src="https://github.com/user-attachments/assets/25e28c1b-205a-4861-a357-b56199ad288e" />
+<br/>
 
+<a href="https://opsabove.com/tools.html">
+  <img src="https://opsabove.com/framerproone.png" alt="FRAMER PRO — Workspace & 360° Monitor" width="900"/>
+</a>
 
----
-
-## What it does
-
-FRAMER takes a video file and outputs JPEG frames ready for WebODM, ODM, Metashape, RealityCapture, DroneDeploy, or any software that works with images.
-
-Works with **360° equirectangular** footage (DJI Avata, Osmo 360, etc.) and **regular flat** footage (DJI Mini, Air, Mavic, phone, action cam, any camera).
-
-GPS is **optional** — FRAMER works with or without an SRT telemetry file.
-
----
-
-## Features
-
-- **GPS-distance sampling** — extract frames based on drone movement so overlap stays consistent regardless of speed *(requires SRT)*
-- **Time Interval mode** — extract frames every N seconds, no GPS needed
-- **18 virtual camera directions** — nadir, zenith, oblique 45°, horizontal 0° (cardinal + diagonal) — *360° mode only*
-- **Equirectangular → perspective reprojection** — each direction becomes a proper rectilinear image — *360° mode only*
-- **GPS EXIF + DJI XMP** — coordinates and gimbal orientation embedded in every JPEG *(when SRT is available)*
-- **Sharpness filter** — automatically skip blurry frames (Gentle / Strict)
-- **Time range** — extract only a specific segment of the video
-- **Virtual Tour** — build a standalone 360° HTML tour with minimap from any 360° footage
+</div>
 
 ---
 
-## Installation
+## Why FRAMER PRO?
 
-Download the latest installer from **[opsabove.com/tools](https://opsabove.com/tools.html)**.
-No Python required — fully self-contained.
+Built specifically for **3D Gaussian Splatting (3DGS)** and **Photogrammetry** — unlike generic fixed-FPS video extractors that dump blurry frames, hover duplicates, and soft 4:2:0 JPEGs into your solver.
 
-**Requirements:** Windows 10 / 11 (x64)
-
----
-
-## Usage
-
-1. Load your video (MP4 / MOV)
-2. Choose **360°** or **Regular** capture type
-3. Choose **GPS sampling** (with SRT) or **Time Interval** (no GPS needed)
-4. Set overlap %, directions, and optional time range
-5. Click **Extract Frames**
-6. Import the output folder into your software of choice
+Works with **any 2:1 360° equirectangular video** (**DJI Avata 360**, **DJI Osmo 360**, **Insta360 X3/X4/X5**, **GoPro MAX**) as well as **regular flat drone, action-cam, or handheld video** — outdoors or indoors, with or without GPS.
 
 ---
 
-## Virtual Tour
+## Key Features
 
-Switch to the **Virtual Tour** tab to build a self-contained `.html` panoramic tour from any 360° footage. No server needed — open in any browser.
+- **Smart Motion & GPS Sampling** — automatically skips hover/standing duplicates and preserves clean overlap (works indoors without GPS).
+- **Best-of-Window Sharpness Picker** — evaluates full-resolution detail (ignoring sky/water), favors clean keyframes, and drops motion blur.
+- **360° Virtual Camera Rigs** — distortion-free Nadir, 45° Oblique, and Horizontal pinhole views with automatic **Follow-Direction** yaw lock and segment-link analysis.
+- **Automatic NVIDIA GPU Acceleration** — accelerates motion analysis and heading detection automatically when a supported NVIDIA GPU is present, with seamless CPU fallback on any laptop or PC.
+- **Still-Grade 4:4:4 JPEG + EXIF GPS** — crisp, color-accurate stills with photogrammetry-safe enhancement and zero geometric distortion.
+- **Ready for Your Solver** — clean outputs for **COLMAP**, **Spirula Studio**, **PostShot**, **SuperSplat**, **RealityCapture**, **Metashape**, and **WebODM**.
+- **Built-in Auto-Updater** — receive new releases automatically directly inside the app.
+
+<div align="center">
+  <a href="https://opsabove.com/tools.html">
+    <img src="https://opsabove.com/framerprovc.png" alt="FRAMER PRO — 360° Virtual Camera Rigs" width="900"/>
+  </a>
+</div>
 
 ---
 
-## Support
+## Download & Licensing
 
-If FRAMER saves you time, consider buying me a coffee ☕
+- **Platform:** Windows 10 / 11 (64-bit) — standalone installer, no Python required.
+- **Free Trial:** **7-day full-featured free trial** (no credit card required).
+- **Full License:** **$19 USD one-time** (permanent license, up to 2 Windows PCs, no subscription).
 
-[![Ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/opsabove)
+👉 **Official Download Page:** **[https://opsabove.com/tools.html](https://opsabove.com/tools.html)**
 
 ---
 
-## License
+## Links & Support
 
-MIT
+- **Website & Downloads:** [opsabove.com/tools](https://opsabove.com/tools.html)
+- **Video Tutorial:** [opsabove.com/tutorials](https://opsabove.com/tutorials.html?item=1796591724702)
+- **Live 3DGS Showcase:** [opsabove.com/spatial](https://opsabove.com/spatial.html)
+- **YouTube:** [@OpsAbove](https://www.youtube.com/@OpsAbove)
+- **Support:** [opsabove@gmail.com](mailto:opsabove@gmail.com)
+
+---
+
+*© OpsAbove. FRAMER PRO is proprietary commercial software. See [Terms of Service](https://opsabove.com/terms.html).*
