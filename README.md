@@ -53,7 +53,7 @@ Works with **any 2:1 360° equirectangular video** (**DJI Avata 360**, **DJI Osm
 - **Free Trial:** **7-day full-featured free trial** (no credit card required).
 - **Full License:** **$19 USD one-time** (permanent license, up to 2 Windows PCs, no subscription).
 
-👉 **Official Download Page:** **[https://opsabove.com/tools.html](https://opsabove.com/tools)**
+👉 **Official Download Page:** **[https://opsabove.com/tools](https://opsabove.com/tools)**
 
 ---
 
