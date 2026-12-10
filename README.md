@@ -40,7 +40,7 @@ Works with **any 2:1 360° equirectangular video** (**DJI Avata 360**, **DJI Osm
 - **Built-in Auto-Updater** — receive new releases automatically directly inside the app.
 
 <div align="center">
-  <a href="https://opsabove.com/tools.html">
+  <a href="https://opsabove.com/tools">
     <img src="https://opsabove.com/framerprovc.png" alt="FRAMER PRO — 360° Virtual Camera Rigs" width="900"/>
   </a>
 </div>
@@ -53,7 +53,7 @@ Works with **any 2:1 360° equirectangular video** (**DJI Avata 360**, **DJI Osm
 - **Free Trial:** **7-day full-featured free trial** (no credit card required).
 - **Full License:** **$19 USD one-time** (permanent license, up to 2 Windows PCs, no subscription).
 
-👉 **Official Download Page:** **[https://opsabove.com/tools.html](https://opsabove.com/tools.html)**
+👉 **Official Download Page:** **[https://opsabove.com/tools.html](https://opsabove.com/tools)**
 
 ---
 
